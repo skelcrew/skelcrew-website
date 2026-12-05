@@ -1,7 +1,7 @@
 import { Footer } from "@/components/footer";
 import { Nav } from "@/components/nav";
 import { SignupForm } from "@/components/signup";
-import { Container } from "@/components/ui";
+import { Container, Label } from "@/components/ui";
 import { site } from "@/lib/site";
 
 // Pre-launch page: a short introduction and the mailing list. The install command
@@ -32,6 +32,7 @@ export default function Home() {
       <Nav />
       <main>
         <Container className="pt-20 pb-20 md:pt-32 md:pb-32">
+          <Label className="mb-8">Launching December 2026</Label>
           <h1 className="mb-8 max-w-[15ch] text-[clamp(44px,6.6vw,96px)] font-semibold leading-[0.98] tracking-[-0.045em]">
             Your own team of coding agents, working while you're away.
           </h1>
