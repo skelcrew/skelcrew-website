@@ -1,12 +1,11 @@
 import { Footer } from "@/components/footer";
-import { InstallCommand } from "@/components/install";
 import { Nav } from "@/components/nav";
 import { SignupForm } from "@/components/signup";
 import { Container } from "@/components/ui";
 import { site } from "@/lib/site";
 
-// Launch page: a short introduction, the install command and the mailing list for release
-// updates. The full page's sections still live in components/.
+// Pre-launch page: a short introduction and the mailing list. The install command
+// (components/install.tsx) and the full page's sections still live in components/.
 
 const points = [
   [
@@ -41,7 +40,10 @@ export default function Home() {
             own sandbox, on your server. They pick up work in the apps your team already uses and
             run on whichever harness you prefer. You close the laptop. You decide what merges.
           </p>
-          <InstallCommand />
+          <SignupForm id="email-top" button="Tell me when it's out" />
+          <p className="mt-4 text-sm text-muted">
+            I'll email you when Skelcrew launches. No newsletter.
+          </p>
 
           <ul className="mt-20 grid gap-6 border-t border-line pt-10 md:mt-28 md:grid-cols-2 md:gap-x-16 md:gap-y-12 lg:grid-cols-4 lg:gap-x-10">
             {points.map(([title, text]) => (
@@ -51,12 +53,6 @@ export default function Home() {
               </li>
             ))}
           </ul>
-
-          <div className="mt-16 border-t border-line pt-10">
-            <p className="mb-1 font-medium text-fg">Get release updates</p>
-            <p className="mb-5 text-fg-2">An email when a new version is out. No newsletter.</p>
-            <SignupForm id="email-updates" button="Get release updates" />
-          </div>
 
           <p className="mt-16 max-w-150 text-fg-2 leading-relaxed">
             Free and open source. Built in public by{" "}
