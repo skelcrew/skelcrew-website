@@ -20,6 +20,8 @@ a Vercel preview link; check your change there too.
 - Static export only. No server code, no API routes, no `next/image` optimisation, nothing that
   needs a Node server at runtime. Pages are server components; add `"use client"` only to
   components that need state or effects (today: `demo.tsx`, `install.tsx`, `signup.tsx`).
+- The home page is in pre-launch mode: the hero shows the email signup. `InstallCommand`
+  (`components/install.tsx`) is kept for launch but not shown.
 - Style with Tailwind classes, in the component. Use the tokens in `app/globals.css`
   (`bg-bg`, `bg-panel`, `text-fg`, `text-fg-2`, `text-muted`, `text-faint`, `border-line`,
   `text-accent`, ...) rather than raw colours. The site is dark only.
