@@ -8,11 +8,11 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });
 
 const description =
-  "Brief a lead agent in the harness you already use. It writes the tasks, a builder takes each one, and a fresh reviewer on another model checks every pull request, on your own server while you're away. You decide what merges.";
+  "An open source runtime that puts builders, reviewers and a lead behind the coding agent you already use. Builders work in their own sandbox on your own machine, a fresh reviewer checks every change, and you decide what merges.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: "Skelcrew · your own team of coding agents",
+  title: "Skelcrew · your own team of AI agents",
   description,
   icons: {
     icon: "/skel-icon.png",
@@ -20,16 +20,16 @@ export const metadata: Metadata = {
   },
   openGraph: {
     siteName: "Skelcrew",
-    title: "Skelcrew · your own team of coding agents",
+    title: "Skelcrew · your own team of AI agents",
     description:
-      "Your own team of coding agents, working while you're away. Open source, on your own server.",
+      "Your own team of AI agents that build, test and ship code. Open source, in your own harness, on your own infra.",
     url: site.url,
     images: [
       {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Skelcrew: your own team of coding agents, working while you're away.",
+        alt: "Skelcrew: your own team of AI agents that build, test and ship code.",
       },
     ],
   },

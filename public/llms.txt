@@ -1,48 +1,32 @@
 # Skelcrew
 
-> Skelcrew is your own team of coding agents, working while you're away. You brief a lead agent in the harness you already use. It writes the tasks and hands each one to a builder, and a fresh reviewer on another model checks every pull request. The team works on your own server, so you can close the laptop. You decide what merges. Open source.
+> Skelcrew is an open source runtime that puts builders, reviewers and a lead behind the coding agent you already use. You keep working in your own harness. When a piece of work can be done without you, your agent hands it to a builder. A reviewer checks the result, and you decide what merges.
 
-Status: early. Earlier versions ran tasks to pull requests through phases, roles and gates defined as files; the current rewrite, started in November 2026, organises agents as a small team instead. No public release yet. Launching December 2026. Sign up for launch news at https://skelcrew.dev
+Status: early. No public release yet. Launching December 2026. Sign up for launch news at https://skelcrew.dev
 
-## The team
+## The crew
 
-- The lead: your agent, in your harness, on your server. It turns what you say into tasks (GitHub issues) and starts a thread on each.
-- Builders: one per task, each in its own clone, branch and sandbox. A builder stays on the thread until the pull request merges.
-- Reviewers: a fresh one every round, on another model than the builder (Codex by default), looking for what the builder missed.
-- You: say what you want, answer questions, and decide what merges.
+- Your agent: your harness, in your terminal, signed in as you. It is the one you talk to.
+- The lead: one per project. It reads the brief your agent wrote, briefs a builder, answers the builder's questions and decides what has to come to you.
+- Builders: one per task, each in its own clone, on its own branch, inside a sandbox.
+- Reviewers: a fresh agent reviews what a builder made before you see it. The builder fixes what it finds, and the reviewer looks again.
+- You: say what you want, answer what reaches your inbox, and decide what merges.
 
-## What you hand off
+## How a task goes
 
-- Task to merged pull request, while you're away
-- Many tasks at once, across repositories
-- Every pull request reviewed by a fresh agent; the verdict is a GitHub review and a `skelcrew/review` status check
-- CI failures and pull request comments wake the builder again
-- It asks you only when it needs you: a builder's question, a review that won't settle, or a pull request that is approved and green
-- You decide what merges
+- Triage: the lead reads the brief and briefs a builder.
+- Build: the builder writes the code and runs your tests.
+- Review: a reviewer checks it, and the builder fixes what it finds.
+- Ready: once the review passes and your tests pass in a fresh clone, the pull request is opened. It merges on your yes.
 
-## Open and adaptable, by design
+## In your own harness, on your own infra
 
-Being open and adaptable is a core design principle. Harnesses, models, forges and servers each sit behind one small seam.
-
-- Harnesses and models: Claude Code and Codex today, builder on one and reviewer on the other. Built to take any harness and any model, on the subscriptions you already pay for. Skelcrew never resells model usage.
-- Forges: GitHub today. GitLab, Forgejo and Codeberg can plug in through the same seam.
-- Servers: the demo runs on a Sprite on Fly.io, which sleeps when there's no work. Any Linux machine that stays on works, reached over SSH.
-- Isolation: a sandbox per agent; your checkouts are never touched; your home folder and credentials are hidden; agents never see your tokens.
+- You start your harness through Skelcrew, for example `sc claude`. It is the same as running the harness, with a line at the top of the screen and a key that shows your tasks.
+- Harnesses: Claude Code is supported first, on the subscription you already pay for. Skelcrew is not built for one harness, and more follow.
+- Forge: GitHub.
+- Runs on your own machine. Needs macOS or Linux, a harness, git and tmux.
+- Isolation: a sandbox per builder; your checkout is never touched; your home folder is hidden; agents never see your GitHub token.
 - Free and open source.
-
-## Settings example
-
-```yaml
-# ~/.config/skelcrew/config.yaml
-harness: claude
-builder:  { model: opus }
-reviewer: { harness: codex }
-max_rounds: 3
-
-# skelcrew.yaml in a repository
-setup: [bun install]
-test: [bun test]
-```
 
 ## Contact
 

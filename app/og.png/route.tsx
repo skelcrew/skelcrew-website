@@ -65,10 +65,10 @@ export function GET() {
           color: color.fg,
         }}
       >
-        Your own team of coding agents, working while you’re away.
+        Your own team of AI agents that build, test and ship code.
       </div>
       <div style={{ display: "flex", marginTop: 18, fontSize: 32, color: color.fg2 }}>
-        Open source. Open and adaptable, on your own server.
+        Open source. In your own harness, on your own infra.
       </div>
       <div
         style={{

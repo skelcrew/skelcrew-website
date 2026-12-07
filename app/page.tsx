@@ -10,19 +10,19 @@ import { site } from "@/lib/site";
 const points = [
   [
     "Agents that work together",
-    "A lead plans the work and hands each task to a builder. A fresh reviewer checks every pull request. The agents pass work between them, so you don't have to.",
+    "A lead briefs the builders and answers their questions. A fresh reviewer checks every change before the pull request is opened. You only hear about what needs you.",
   ],
   [
-    "Always on, sandboxed",
-    "The team runs on a server you control and keeps working after you close the laptop. Every agent gets its own branch and sandbox, and never sees your tokens.",
+    "In your own harness",
+    "Keep working in the coding agent you already use. When something can be done without you, your agent hands it off, and you carry on with your own work.",
   ],
   [
-    "In the apps you already use",
-    "Work comes in as GitHub issues and goes out as pull requests, so your team keeps working where it already works. More apps through plugins.",
+    "On your own infra, sandboxed",
+    "Skelcrew runs on your own machine. Every builder works in its own clone and sandbox, and never sees your GitHub token.",
   ],
   [
-    "Any harness, any model",
-    "Claude Code and Codex today, on the subscriptions you already pay for. Built to take any harness and any model, so you're never locked in.",
+    "Not built for one harness",
+    "Claude Code is supported first, on the subscription you already pay for. More harnesses follow.",
   ],
 ];
 
@@ -34,12 +34,12 @@ export default function Home() {
         <Container className="pt-20 pb-20 md:pt-32 md:pb-32">
           <Label className="mb-8">Launching December 2026</Label>
           <h1 className="mb-8 max-w-[15ch] text-[clamp(44px,6.6vw,96px)] font-semibold leading-[0.98] tracking-[-0.045em]">
-            Your own team of coding agents, working while you're away.
+            Your own team of AI agents that build, test and ship code.
           </h1>
           <p className="mb-10 max-w-150 text-[clamp(18px,1.9vw,22px)] leading-normal text-fg-2">
-            Skelcrew gives you a team of coding agents that work together, always on and each in its
-            own sandbox, on your server. They pick up work in the apps your team already uses and
-            run on whichever harness you prefer. You close the laptop. You decide what merges.
+            Skelcrew is an open source runtime that puts builders, reviewers and a lead behind the
+            coding agent you already use. Each builder works in its own sandbox, on your own
+            machine. You decide what merges.
           </p>
           <SignupForm id="email-top" button="Tell me when it's out" />
           <p className="mt-4 text-sm text-muted">
