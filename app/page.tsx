@@ -13,8 +13,8 @@ const points = [
     "A lead briefs the builders and answers their questions. A fresh reviewer checks every change before the pull request is opened. You only hear about what needs you.",
   ],
   [
-    "In your own harness",
-    "Keep working in the coding agent you already use. When something can be done without you, your agent hands it off, and you carry on with your own work.",
+    "Your harness stays the cockpit",
+    "Keep working hands on in the coding agent you already use. When something can be done without you, your agent hands it to the software factory behind it, and you carry on.",
   ],
   [
     "On your own infra, sandboxed",
