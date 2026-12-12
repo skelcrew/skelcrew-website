@@ -32,7 +32,7 @@ export default function Home() {
       <Nav />
       <main>
         <Container className="pt-20 pb-20 md:pt-32 md:pb-32">
-          <Label className="mb-8">Launching December 2026</Label>
+          <Label className="mb-8">In private beta</Label>
           <h1 className="mb-8 max-w-[15ch] text-[clamp(44px,6.6vw,96px)] font-semibold leading-[0.98] tracking-[-0.045em]">
             Your own team of AI{"\u00a0"}agents that build, test and ship code.
           </h1>
