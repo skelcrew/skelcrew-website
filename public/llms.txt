@@ -2,7 +2,7 @@
 
 > Skelcrew is an open source runtime that puts builders, reviewers and a lead behind the coding agent you already use. You keep working in your own harness. When a piece of work can be done without you, your agent hands it to a builder. A reviewer checks the result, and you decide what merges.
 
-Status: early. No public release yet. Launching December 2026. Sign up for launch news at https://skelcrew.dev
+Status: early. In private beta. No public release yet. Sign up for launch news at https://skelcrew.dev
 
 ## The crew
 
